@@ -46,19 +46,19 @@ It uses **Chakra UI** for styling and **Zustand** for state management.
 
 ## 📂 Project Structure
 
-├── backend # Express + MongoDB API
-│ ├── constants.js
-│ ├── models/
-│ ├── routes/
-│ ├── server.js
-│ └── ...
-├── frontend # React + Chakra UI + Zustand app
-│ ├── src/
-│ │ ├── components/
-│ │ ├── pages/
-│ │ ├── store/
-│ │ └── main.jsx
-├── node_modules
-├── package.json
-├── package-lock.json
-└── README.md
+├── backend # Express + MongoDB API \
+│ ├── constants.js \
+│ ├── models/ \
+│ ├── routes/ \
+│ ├── server.js \
+│ └── ... \
+├── frontend # React + Chakra UI + Zustand app \
+│ ├── src/ \
+│ │ ├── components/ \
+│ │ ├── pages/ \
+│ │ ├── store/ \
+│ │ └── main.jsx \
+├── node_modules \
+├── package.json \
+├── package-lock.json \
+└── README.md \
