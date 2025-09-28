@@ -36,7 +36,6 @@ It uses **Chakra UI** for styling and **Zustand** for state management.
 - React (Vite)  
 - Chakra UI  
 - Zustand  
-- Axios  
 
 **Backend**
 - Node.js  
